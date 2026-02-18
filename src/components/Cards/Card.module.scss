@@ -1,0 +1,29 @@
+.card {
+ padding: 1rem;
+  width: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1a1a1a;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  font-family: sans-serif;
+}
+
+.cardHeader {
+  background: #333;
+  padding: 16px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.cardBody {
+  padding: 16px;
+  line-height: 1.4;
+}
+
+.cardFooter {
+  background: #222;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}

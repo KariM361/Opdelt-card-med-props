@@ -1,9 +1,11 @@
+import style from './Card.module.scss'
+
 interface CardFooterProps {
   content: string;
 }
 
 export function CardFooter({ content }: CardFooterProps) {
   return (
-    <div className="cardFooter">{content}</div>
+    <div className={style.cardFooter}>{content}</div>
   );
 }
